@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shawn Cleverson Soriano's Super Mario themed student portfolio and Java laboratory activities.">
+  <meta name="theme-color" content="#e83b35">
+  <title>Shawn Cleverson Soriano | Super Mario Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-stripe"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Go to home"><span class="brand-mark">★</span> SHAWN'S WORLD</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="navMenu">
+      <a href="#home">HOME</a>
+      <a href="#about">ABOUT</a>
+      <a href="#labs">LAB TASKS</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pixel-dot"></span> PLAYER 1 • STUDENT PORTFOLIO</p>
+          <h1>IT'S-A ME,<br><span>SHAWN!</span></h1>
+          <p class="hero-subtitle">Welcome to my little corner of the Mushroom Kingdom.</p>
+          <p class="hero-description">I'm <strong>Shawn Cleverson Soriano</strong>. This is where I showcase my learning journey, Java activities, and the skills I'm building one level at a time.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#labs">VIEW MY LABS <span>➜</span></a>
+            <a class="btn btn-ghost" href="#about">ABOUT ME</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Mario inspired pixel art decorations">
+          <div class="sun"></div>
+          <div class="question-block">?</div>
+          <div class="coin coin-a">¢</div><div class="coin coin-b">¢</div>
+          <div class="pipe"><div class="pipe-top"></div></div>
+          <div class="hill hill-back"></div><div class="hill hill-front"></div>
+          <div class="pixel-mushroom"><span></span></div>
+          <div class="ground"></div>
+          <div class="level-label">WORLD 1-1</div>
+        </div>
+      </div>
+      <div class="wave"></div>
+    </section>
+
+    <section class="stats-strip" aria-label="Portfolio highlights">
+      <div><span class="stat-icon">🍄</span><strong>4</strong><small>LAB LEVELS</small></div>
+      <div><span class="stat-icon">💻</span><strong>JAVA</strong><small>MY LANGUAGE</small></div>
+      <div><span class="stat-icon">⭐</span><strong>100%</strong><small>KEEP LEARNING</small></div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-heading">
+        <p class="kicker">PLAYER PROFILE</p>
+        <h2>ABOUT <span>ME</span></h2>
+        <p class="section-intro">Every expert was once a beginner. Here's a little about the player behind this portfolio.</p>
+      </div>
+      <div class="about-card">
+        <div class="avatar-frame"><div class="avatar">👨‍💻</div><span class="level-badge">PLAYER 1</span></div>
+        <div class="about-content">
+          <h3>Shawn Cleverson Soriano</h3>
+          <p class="role">STUDENT • FUTURE IT PROFESSIONAL</p>
+          <p>Hello! I'm Shawn. I'm exploring the world of Information Technology and learning how to turn ideas into working programs. This portfolio collects my laboratory tasks and shows my progress as I learn Java programming.</p>
+          <div class="skill-tags"><span>Java</span><span>Problem Solving</span><span>Arrays</span><span>Methods</span><span>Recursion</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="labs section" id="labs">
+      <div class="section-heading">
+        <p class="kicker">SELECT YOUR LEVEL</p>
+        <h2>MY <span>LAB TASKS</span></h2>
+        <p class="section-intro">Choose a level to view the activity PDF. Each task opens right here, so you can read it without leaving the page.</p>
+      </div>
+      <div class="lab-grid">
+        <article class="lab-card">
+          <div class="card-top red"><span class="level">LEVEL 01</span><span class="card-icon">▦</span></div>
+          <div class="card-body">
+            <p class="topic">2D ARRAYS • LOOPS</p>
+            <h3>Matrix Program</h3>
+            <p>Input nine numbers into a 3×3 matrix, then calculate each row, column, and diagonal sum.</p>
+            <div class="card-meta"><span>📄 PDF DOCUMENT</span><span>4 PAGES</span></div>
+            <button class="view-btn" data-pdf="labs/lab-task-1-matrix.pdf" data-title="Lab Task 1 — Matrix Program">VIEW LAB TASK <span>↗</span></button>
+            <a class="download-link" href="labs/lab-task-1-matrix.pdf" download>Download PDF</a>
+          </div>
+        </article>
+        <article class="lab-card">
+          <div class="card-top blue"><span class="level">LEVEL 02</span><span class="card-icon">▤</span></div>
+          <div class="card-body">
+            <p class="topic">3D ARRAYS • AVERAGES</p>
+            <h3>Student Grade Calculator</h3>
+            <p>Store grades for students across two sections and calculate student and section averages.</p>
+            <div class="card-meta"><span>📄 PDF DOCUMENT</span><span>4 PAGES</span></div>
+            <button class="view-btn" data-pdf="labs/lab-task-2-three-dimensional-array.pdf" data-title="Lab Task 2 — Student Grade Calculator">VIEW LAB TASK <span>↗</span></button>
+            <a class="download-link" href="labs/lab-task-2-three-dimensional-array.pdf" download>Download PDF</a>
+          </div>
+        </article>
+        <article class="lab-card">
+          <div class="card-top yellow"><span class="level">LEVEL 03</span><span class="card-icon">★</span></div>
+          <div class="card-body">
+            <p class="topic">METHODS • IF-ELSE</p>
+            <h3>Student Grade Management</h3>
+            <p>Enter student details and grades, calculate the average, and display a letter or numeric grade with remarks.</p>
+            <div class="card-meta"><span>📄 PDF DOCUMENT</span><span>3 PAGES</span></div>
+            <button class="view-btn" data-pdf="labs/lab-task-3-student-grade-management.pdf" data-title="Lab Task 3 — Student Grade Management">VIEW LAB TASK <span>↗</span></button>
+            <a class="download-link" href="labs/lab-task-3-student-grade-management.pdf" download>Download PDF</a>
+          </div>
+        </article>
+        <article class="lab-card">
+          <div class="card-top green"><span class="level">LEVEL 04</span><span class="card-icon">∞</span></div>
+          <div class="card-body">
+            <p class="topic">RECURSION • EXCEPTIONS</p>
+            <h3>Recursive Number Sum</h3>
+            <p>Use recursion to add a range of numbers and exception handling to validate inputs.</p>
+            <div class="card-meta"><span>📄 PDF DOCUMENT</span><span>3 PAGES</span></div>
+            <button class="view-btn" data-pdf="labs/lab-task-4-recursion-and-exceptions.pdf" data-title="Lab Task 4 — Recursion and Exceptions">VIEW LAB TASK <span>↗</span></button>
+            <a class="download-link" href="labs/lab-task-4-recursion-and-exceptions.pdf" download>Download PDF</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <div class="star-row">✦　★　✦</div>
+      <p>“The journey of a thousand miles begins with a single step.”</p>
+      <span>— KEEP LEVELING UP —</span>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-heading">
+        <p class="kicker">END OF THE LEVEL</p>
+        <h2>THANKS FOR <span>VISITING!</span></h2>
+        <p class="section-intro">Thanks for checking out my portfolio. More levels and projects will be added as I continue learning.</p>
+      </div>
+      <a class="btn btn-primary" href="#home">BACK TO TOP ↑</a>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand">🍄 SHAWN'S WORLD</div><p>Designed with ♥ and a little Mushroom Kingdom magic.</p><small>© <span id="year"></span> Shawn Cleverson Soriano • Student Portfolio</small></footer>
+
+  <div class="pdf-modal" id="pdfModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <div class="modal-header"><div><span class="modal-kicker">NOW PLAYING</span><h3 id="modalTitle">Lab Task</h3></div><button class="close-modal" id="closeModal" aria-label="Close PDF viewer">✕</button></div>
+      <iframe id="pdfFrame" title="Lab task PDF viewer"></iframe>
+      <div class="modal-footer"><span>Having trouble viewing? </span><a id="openPdf" href="#" target="_blank" rel="noopener">Open PDF in a new tab</a></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
